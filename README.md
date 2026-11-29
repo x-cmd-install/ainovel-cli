@@ -32,27 +32,27 @@ Total: **65,788** lines of code across **347** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.7.10` (2026-10-15)
-- **Last commit**: 2026-11-08
+- **Last commit**: 2026-11-28
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 2,384 · **Forks**: 483 · **Open issues**: 123 · **Contributors**: 10
+- **Stars**: 2,388 · **Forks**: 483 · **Open issues**: 123 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 15 · **Open PRs**: 4 · **Closed issues**: 100 · **Open issues**: 23 · **Commits**: 318
+- **Releases**: 34 · **Merged PRs**: 15 · **Open PRs**: 4 · **Closed issues**: 100 · **Open issues**: 23 · **Commits**: 319
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 2 | 1 | 5 | 7 | 10 |
-| last60d | 2026-09-29 | 1 | 2 | 1 | 13 | 10 | 11 |
-| 90d | 2026-08-30 | 3 | 3 | 1 | 20 | 11 | 25 |
-| last180d | 2026-06-01 | 24 | 14 | 4 | 84 | 21 | 152 |
-| 360d | 2025-12-03 | 34 | 15 | 4 | 100 | 23 | 297 |
-| last720d | 2024-12-08 | 34 | 15 | 4 | 100 | 23 | 318 |
+| 30d | 2026-10-30 | 0 | 2 | 1 | 5 | 7 | 0 |
+| last60d | 2026-09-30 | 1 | 2 | 1 | 13 | 10 | 0 |
+| 90d | 2026-08-31 | 3 | 3 | 1 | 18 | 11 | 0 |
+| last180d | 2026-06-02 | 24 | 14 | 4 | 83 | 21 | 0 |
+| 360d | 2025-12-04 | 34 | 15 | 4 | 100 | 23 | 0 |
+| last720d | 2024-12-09 | 34 | 15 | 4 | 100 | 23 | 319 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for ainovel-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:52:13Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:25:13Z._
