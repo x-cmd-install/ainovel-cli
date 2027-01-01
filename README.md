@@ -37,7 +37,7 @@ Total: **65,788** lines of code across **347** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,524 · **Forks**: 502 · **Open issues**: 124 · **Contributors**: 10
+- **Stars**: 2,528 · **Forks**: 501 · **Open issues**: 124 · **Contributors**: 10
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **65,788** lines of code across **347** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-11-01 | 0 | 2 | 2 | 5 | 7 | 11 |
-| 90d | 2026-10-02 | 1 | 2 | 2 | 11 | 11 | 12 |
-| last180d | 2026-07-04 | 13 | 9 | 4 | 43 | 18 | 83 |
-| 360d | 2026-01-05 | 34 | 15 | 5 | 100 | 24 | 298 |
-| last720d | 2025-01-10 | 34 | 15 | 5 | 100 | 24 | 319 |
+| 30d | 2026-12-02 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-11-02 | 0 | 2 | 2 | 5 | 7 | 11 |
+| 90d | 2026-10-03 | 1 | 2 | 2 | 11 | 11 | 12 |
+| last180d | 2026-07-05 | 11 | 9 | 4 | 43 | 18 | 83 |
+| 360d | 2026-01-06 | 34 | 15 | 5 | 100 | 24 | 298 |
+| last720d | 2025-01-11 | 34 | 15 | 5 | 100 | 24 | 319 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for ainovel-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:29:05Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:44:07Z._
