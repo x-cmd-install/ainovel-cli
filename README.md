@@ -14,15 +14,15 @@ x install ainovel-cli
 
 ## Code insight
 
-Total: **65,788** lines of code across **347** files in the top 5 languages.
+Total: **70,981** lines of code across **387** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 65,479 | 4,704 | 5,985 | 341 |
-| Python | 128 | 3 | 31 | 1 |
+| Go | 70,828 | 3,845 | 4,644 | 383 |
 | Sh | 98 | 8 | 18 | 1 |
-| Json | 54 | 0 | 0 | 3 |
-| Dockerfile | 19 | 0 | 11 | 1 |
+| Json | 24 | 0 | 0 | 1 |
+| Dockerfile | 21 | 1 | 11 | 1 |
+| Yaml | 10 | 0 | 0 | 1 |
 
 ## Source
 
@@ -32,27 +32,27 @@ Total: **65,788** lines of code across **347** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.7.10` (2026-10-15)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2027-01-01
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 2,528 · **Forks**: 501 · **Open issues**: 124 · **Contributors**: 10
+- **Stars**: 2,532 · **Forks**: 501 · **Open issues**: 124 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 15 · **Open PRs**: 5 · **Closed issues**: 100 · **Open issues**: 24 · **Commits**: 319
+- **Releases**: 34 · **Merged PRs**: 16 · **Open PRs**: 4 · **Closed issues**: 101 · **Open issues**: 23 · **Commits**: 385
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-11-02 | 0 | 2 | 2 | 5 | 7 | 11 |
-| 90d | 2026-10-03 | 1 | 2 | 2 | 11 | 11 | 12 |
-| last180d | 2026-07-05 | 11 | 9 | 4 | 43 | 18 | 83 |
-| 360d | 2026-01-06 | 34 | 15 | 5 | 100 | 24 | 298 |
-| last720d | 2025-01-11 | 34 | 15 | 5 | 100 | 24 | 319 |
+| 30d | 2026-12-03 | 0 | 1 | 0 | 0 | 1 | 9 |
+| last60d | 2026-11-03 | 0 | 3 | 1 | 6 | 6 | 23 |
+| 90d | 2026-10-04 | 1 | 3 | 1 | 11 | 10 | 55 |
+| last180d | 2026-07-06 | 11 | 10 | 3 | 43 | 17 | 147 |
+| 360d | 2026-01-07 | 34 | 16 | 4 | 101 | 23 | 362 |
+| last720d | 2025-01-12 | 34 | 16 | 4 | 101 | 23 | 385 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for ainovel-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:44:07Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:31:07Z._
